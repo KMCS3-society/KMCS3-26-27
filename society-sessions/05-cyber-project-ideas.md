@@ -1,6 +1,6 @@
 # Winter Break: Build Your Cyber Portfolio 
 
-- **Date:** 16-December-2026
+- **Date:** 16 December 2026
 - **Format:** Talk 
 - **Speaker or facilitator:**  Ravleen Bajwa, VP of Women in Cyber (KMCS3)
 - **Level:**  All
