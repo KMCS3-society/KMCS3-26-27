@@ -1,9 +1,9 @@
 # [Event name]
 
-**Date:** 
-**Format:** talk / workshop
-**Speaker or facilitator:** 
-**Level:** 
+- **Date:** 
+- **Format:** talk / workshop
+- **Speaker or facilitator:** 
+- **Level:** 
 
 ## Summary
 2-4 bullet points.
