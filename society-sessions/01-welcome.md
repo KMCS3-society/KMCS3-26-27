@@ -1,4 +1,4 @@
-# First Meeting: Welcome Talk
+# Welcome Talk
 
 - **Date:** 29 October 2026
 - **Format:** Talk 
