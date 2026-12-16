@@ -2,7 +2,7 @@
 
 - **Date:** 26 November 2026
 - **Format:** Workshop
-- **Speaker or facilitator:** Brandon Swann
+- **Speaker or facilitator:** Brandon Swann, Ravleen Bajwa (supporting)
 - **Level:** Beginner 
 
 ## Summary
