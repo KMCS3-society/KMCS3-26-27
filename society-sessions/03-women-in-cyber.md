@@ -1,9 +1,9 @@
 # Women in Cyber: Roles, Reality and Next Steps
 
-- **Date: 12-11-2026** 
-- **Format: Talk** 
-- **Speaker or facilitator: Ravleen Bajwa, VP for Women in Cyber (KMCS3)** 
-- **Level: All** 
+- **Date:**  12-11-2026
+- **Format:**  Talk
+- **Speaker or facilitator:**  Ravleen Bajwa, VP for Women in Cyber (KMCS3)
+- **Level:**  All
 
 ## Summary
 - Introduced the new Women in Cyber name and how we fit within KMCS3
