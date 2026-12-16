@@ -1,6 +1,6 @@
-# [Event name]
+# GitHub Basics: Building a Cyber Security Portfolio
 
-- **Date:** 
+- **Date:** 26 November 2026
 - **Format:** talk / workshop
 - **Speaker or facilitator:** 
 - **Level:** 
