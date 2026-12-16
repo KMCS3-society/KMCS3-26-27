@@ -23,7 +23,6 @@
 - Tools: GitHub, Markdown
 - PowerPoint: [link]
 - Other resources:
-  - [Example portfolio repository](https://github.com/bswann123/bs-cyber-security)
   - [Markdown Guide: Basic Syntax](https://markdownguide.org/basic-syntax)
   - Basic writing and formatting syntax (GitHub Docs)
     
