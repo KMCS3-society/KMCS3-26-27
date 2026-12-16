@@ -1,6 +1,6 @@
 # Women in Cyber: Roles, Reality and Next Steps
 
-- **Date:**  12-11-2026
+- **Date:**  12-November-2026
 - **Format:**  Talk
 - **Speaker or facilitator:**  Ravleen Bajwa, VP for Women in Cyber (KMCS3)
 - **Level:**  All
@@ -32,12 +32,13 @@
   - Statistics: WomenTech Network, Women in Tech Stats 2026
 
 ## Github/Linkedin Tips
-**LinkedIn**
+
+### LinkedIn
 - Share a stat that stood out to you, with its source (WomenTech Network, 2026)
 - Post one small thing you could do to make a space more welcoming
 - Say what you plan to do next (attend sessions, build a portfolio) and tag KMCS3
 
-**GitHub**
+### GitHub 
 - Add an "About me" README: who you are and what you want to learn
 - Write up a beginner job advert, highlighting the actions and skills it lists
 - Add 3 to 5 takeaways from the talk
