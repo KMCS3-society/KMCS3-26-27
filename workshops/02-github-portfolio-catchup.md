@@ -6,7 +6,7 @@
 - **Level:** Beginner 
 
 ## Summary
-_Catch-up session for those who missed the previous workshop_
+_Catch-up session for those who missed the previous workshop. Session was online, on Teams_
 
 Introduced GitHub as a place to show your work, share one link on your CV or LinkedIn, and show your progress to employers.
 - Learned four key words: repository, README, commit and Markdown.
