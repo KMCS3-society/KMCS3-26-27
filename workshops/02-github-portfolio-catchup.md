@@ -1,4 +1,4 @@
-# GitHub Basics: Building a Cyber Security Portfolio (Catch - up)
+# GitHub Basics: Building a Cyber Security Portfolio Catchup - Online
 
 - **Date:** 16 December 2026
 - **Format:** Workshop
@@ -21,7 +21,7 @@
 
 ## Materials
 - Tools: GitHub, Markdown
-- PowerPoint: [link]
+- PowerPoint: [02 Github Portfolio Catchup - Online](/presentations/02-github-portfolio-catchup.pdf)
 - Other resources:
   - [Markdown Guide: Basic Syntax](https://markdownguide.org/basic-syntax)
   - Basic writing and formatting syntax (GitHub Docs)
