@@ -24,7 +24,7 @@
 
 ## Materials
 - Tools: TryHackMe, Cisco Networking Academy, CryptoHack, PortSwigger Academy, Autopsy, Hack The Box, GitHub, LinkedIn
-- PowerPoint: [05 Cyber Project Ideas](/presentations/05-cyber-project-ideas.pptx)
+- PowerPoint: [05 Cyber Project Ideas](/presentations/05-cyber-project-ideas.pdf)
 - Other resources:
   - TryHackMe Advent of Cyber
   - NCSC Annual Review 2026
@@ -42,7 +42,7 @@
 
 ### LinkedIn
 
-- Post what you learnt after each lab or stage, using key terms (for example phishing, log analysis, SQL injection).
+- Post what you learnt after each lab or stage, using key terms (for example, phishing, log analysis, SQL injection).
 - Mention the platform and what you built or wrote up, and link to your GitHub write-up.
 - Keep it in your own words and tag KMCS3 
 
