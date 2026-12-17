@@ -22,7 +22,7 @@
 
 ## Materials
 - Tools: PowerPoint, Kahoot, TryHackMe
-- PowerPoint: [Welcome Talk PowerPoint](/presentations/01-welcome.pdf) 
+- PowerPoint: [01 Welcome Talk](/presentations/01-welcome.pdf) 
 - Other resources:
   - [KMCS3 at Kent](https://research.kent.ac.uk/cyber/kmcs3)
   - [KMCS3 on LinkedIn](https://linkedin.com/company/kmcs3)
