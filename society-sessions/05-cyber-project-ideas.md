@@ -26,10 +26,20 @@
 - Tools: TryHackMe, Cisco Networking Academy, CryptoHack, PortSwigger Academy, Autopsy, Hack The Box, GitHub, LinkedIn
 - PowerPoint: [05 Cyber Project Ideas](/presentations/05-cyber-project-ideas.pdf)
 - Other resources:
-  - TryHackMe Advent of Cyber
-  - NCSC Annual Review 2026
-  - Cyber Security in the Age of AI (Alan Turing Institute)
-  - SpringPod work experience
+  - [NCSC Annual Review 2026](https://www.ncsc.gov.uk/sites/default/files/2026-11/ncsc-annual-review-2026.pdf)
+  - [Cyber Security in the Age of AI (Alan Turing Institute)](https://www.turing.ac.uk/courses/cyber-security-age-ai?googsrc=ai-uk)
+  - [TryHackMe Presecurity/Cyber Security/SOC level 1 etc](https://tryhackme.com/resources/blog/free_path)
+  - [Cisco Junior Cyber Security Analyst Pathway](https://www.netacad.com/career-paths/cybersecurity?courseLang=en-US)
+  - [TryHackMe Advent of Cyber](https://tryhackme.com/adventofcyber26)
+  - [Substack for blog submissions](https://substack.com/)
+  - [SpringPod Online work experience](https://www.springpod.com/)
+  - [Hack the Box - Dedicated AI section](https://www.hackthebox.com/ai)
+
+    Course-specific learning 
+  - [Learn Cryptography for free](https://cryptohack.org/)
+  - [Port Swinger Academy (expensive)](https://portswigger.net/web-security)
+  - [Digital Forensics (expensive)](https://www.autopsy.com/training/) 
+
     
 ## Github/Linkedin Tips
 
