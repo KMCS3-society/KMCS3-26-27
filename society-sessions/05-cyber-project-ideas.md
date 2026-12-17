@@ -34,8 +34,11 @@
   - [Substack for blog submissions](https://substack.com/)
   - [SpringPod Online work experience](https://www.springpod.com/)
   - [Hack the Box - Dedicated AI section](https://www.hackthebox.com/ai)
+    
 
-    Course-specific learning 
+    Course-specific learning/labs: 
+
+    
   - [Learn Cryptography for free](https://cryptohack.org/)
   - [Port Swinger Academy (expensive)](https://portswigger.net/web-security)
   - [Digital Forensics (expensive)](https://www.autopsy.com/training/) 
