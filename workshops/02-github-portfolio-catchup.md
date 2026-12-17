@@ -1,4 +1,4 @@
-# GitHub Basics: Building a Cyber Security Portfolio Catchup - Online
+# GitHub Basics: Building a Cyber Security Portfolio Catch-up - Online
 
 - **Date:** 16 December 2026
 - **Format:** Workshop
@@ -6,7 +6,9 @@
 - **Level:** Beginner 
 
 ## Summary
- Introduced GitHub as a place to show your work, share one link on your CV or LinkedIn, and show your progress to employers.
+_Catch-up session for those who missed the previous workshop_
+
+Introduced GitHub as a place to show your work, share one link on your CV or LinkedIn, and show your progress to employers.
 - Learned four key words: repository, README, commit and Markdown.
 - Built a public portfolio repository live in the browser, with a README front page and a folder for each module.
 - Used Markdown to add an introduction, contact links, a modules table and a folder structure.
@@ -21,7 +23,7 @@
 
 ## Materials
 - Tools: GitHub, Markdown
-- PowerPoint: [02 Github Portfolio Catchup - Online](/presentations/02-github-portfolio-catchup.pdf)
+- PowerPoint: [02 GitHub Portfolio Catchup - Online](/presentations/02-github-portfolio-catchup.pdf)
 - Other resources:
   - [Markdown Guide: Basic Syntax](https://markdownguide.org/basic-syntax)
  
