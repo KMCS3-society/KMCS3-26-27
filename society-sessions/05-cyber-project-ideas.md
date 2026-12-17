@@ -24,7 +24,7 @@
 
 ## Materials
 - Tools: TryHackMe, Cisco Networking Academy, CryptoHack, PortSwigger Academy, Autopsy, Hack The Box, GitHub, LinkedIn
-- PowerPoint: [link]
+- PowerPoint: [05 Cyber Project Ideas](/presentations/05-cyber-project-ideas.pptx)
 - Other resources:
   - TryHackMe Advent of Cyber
   - NCSC Annual Review 2026
