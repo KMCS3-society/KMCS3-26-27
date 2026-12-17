@@ -21,7 +21,7 @@
 
 ## Materials
 - Tools: GitHub, Markdown
-- PowerPoint: [01 Github Portfolio](/presentations/01-github-portfolio.pptx)
+- PowerPoint: [01 Github Portfolio](/presentations/01-github-portfolio.pdf)
 - Other resources:
   - [Markdown Guide: Basic Syntax](https://markdownguide.org/basic-syntax)
   - Basic writing and formatting syntax (GitHub Docs)
