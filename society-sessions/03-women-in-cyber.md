@@ -27,7 +27,7 @@
 - Tools: PowerPoint, GitHub, LinkedIn
 - PowerPoint: [03 Women in Cyber](/presentations/03-women-in-cyber.pptx)
 - Other resources:
-  - [TechFirst Women's Programme (GOV.UK)](add link)
+  - [TechFirst Women's Programme (GOV.UK)](https://www.gov.uk/guidance/techfirst-womens-programme)
   - WeAreTechWomen, Code First Girls, Women in Tech UK, techUK Returners Hub, Skills Bootcamps, School of Code, OpenLearn
   - Statistics: WomenTech Network, Women in Tech Stats 2026
 
