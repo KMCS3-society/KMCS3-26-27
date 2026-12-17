@@ -1,4 +1,4 @@
-# GitHub Basics: Building a Cyber Security Portfolio Catch-up - Online
+# GitHub Basics: Building a Cyber Security Portfolio Catch-up (Online)
 
 - **Date:** 16 December 2026
 - **Format:** Workshop
