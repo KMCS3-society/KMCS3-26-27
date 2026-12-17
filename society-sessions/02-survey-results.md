@@ -26,7 +26,7 @@
 
 ## Materials
  Tools: PowerPoint, LinkedIn
-- PowerPoint: [link]
+- PDF: [Survey Results PDF](/presentations/02-survey-results.pdf)
 - Other resources:
   - [Hack the Isles](https://cyberspark.group/hack-the-isles)
   - [KMCS3 on LinkedIn](https://linkedin.com/company/kmcs3)
