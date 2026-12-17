@@ -24,7 +24,7 @@
 
 ## Materials
 - Tools: PowerPoint, Wireshark, nmap, TryHackMe, Cisco Networking Academy, GitHub
-- PowerPoint: [link]
+- PowerPoint: [04 Security Plus](/presentations/04-security-plus.pdf)
 - Other resources:
   - [CompTIA Security+](https://comptia.org/en-us/certifications/security)
   - Official SY0-701 exam objectives
