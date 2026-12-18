@@ -42,6 +42,6 @@ To contribute, take part in one of our [challenges](https://github.com/KMCS3-soc
 - [First name](link to their GitHub portfolio)
 
 ## How contributions are featured
-1. Choose a challenge from the [Issues](https://github.com/KMCS3-society/KMCS3-26-27/issues)tab.
+1. Choose a challenge from the [Issues](https://github.com/KMCS3-society/KMCS3-26-27/issues) tab.
 2. Add your response as a comment.
 3. If you would like your response to be featured on this page, say so in your comment. We will ask for your permission before publishing anything.
