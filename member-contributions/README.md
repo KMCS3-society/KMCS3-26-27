@@ -1,6 +1,6 @@
 <div align="center">
 
-# Member contributions
+# ⭐ Member contributions ⭐
 
 </div>
 
