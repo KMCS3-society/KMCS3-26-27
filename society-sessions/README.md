@@ -2,7 +2,6 @@
 
 Write-ups of our society talks and meetings. Each one covers what we discussed, the materials used, and GitHub and LinkedIn tips so you can turn what you learned into portfolio evidence.
 
-The matching slides are in the [presentations](../presentations) folder, using the same numbers.
 
 ## Sessions
 
@@ -16,7 +15,7 @@ The matching slides are in the [presentations](../presentations) folder, using t
 
 ## What each write-up includes
 - **Details:** date, format (talk or workshop), speaker and level.
-- **Summary:** 2 to 4 bullet points.
+- **Summary:** session points.
 - **What we covered:** the main topics.
 - **Materials:** tools, slides and other resources.
 - **GitHub and LinkedIn tips:** ideas for sharing what you learned.
