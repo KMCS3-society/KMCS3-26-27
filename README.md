@@ -1,8 +1,11 @@
 <div align="center">
 
-# KMCS3 26/27
+# KMCS3
 
 **Kent & Medway Cyber Security Student Society**
+
+_Academic year 2026/2027_ 
+
 
 [![Society page](https://img.shields.io/badge/Society%20page-CE1126?style=for-the-badge&logo=googlechrome&logoColor=white)](https://research.kent.ac.uk/cyber/kmcs3/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-CE1126?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/kmcs3)
