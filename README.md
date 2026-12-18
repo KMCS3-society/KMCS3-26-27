@@ -13,9 +13,11 @@ _Academic year 2026/2027_
 
 </div>
 
+---
+
+
 KMCS3 is the University of Kent's cyber security student society, running under the Institute of Cyber Security for Society (iCSS). It is open to students at Kent and Medway institutions, people living in the area, and alumni. No experience needed.
 
----
 
 ## Contents
 - [Society sessions](#society-sessions)
