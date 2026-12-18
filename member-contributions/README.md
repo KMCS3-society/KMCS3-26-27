@@ -2,7 +2,7 @@
 
 This page showcases work from KMCS3 members: written explanations, write-ups, challenge responses and shared resources. Contributions are published with the contributor's permission and credited by name.
 
-To contribute, take part in one of our [challenges](../../issues).
+To contribute, take part in one of our [challenges](https://github.com/KMCS3-society/KMCS3-26-27/issues).
 
 ## Contents
 - [Session summaries](#session-summaries)
@@ -42,6 +42,6 @@ To contribute, take part in one of our [challenges](../../issues).
 - [First name](link to their GitHub portfolio)
 
 ## How contributions are featured
-1. Choose a challenge from the [Issues](../../issues) tab.
+1. Choose a challenge from the [Issues](https://github.com/KMCS3-society/KMCS3-26-27/issues)tab.
 2. Add your response as a comment.
 3. If you would like your response to be featured on this page, say so in your comment. We will ask for your permission before publishing anything.
